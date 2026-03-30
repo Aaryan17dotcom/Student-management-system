@@ -1,2 +1,2 @@
-# Student-management-system
-Console-based Student Management System written in C with file handling.
+# Student Management System (C Project)
+A simple Student Management System in C using file handling to add, view, search, and delete student records.
